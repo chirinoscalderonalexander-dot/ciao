@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+</head>
+<body>
+    <div class="border w-75 mx-auto text-center">
+        <h1>Gioco</h1>
+        <i id="freccia" onclick="mostraistruzioni()" class="bi bi-arrow-right-circle-fill"></i>
+         <span>istruzioni</span>
+        <p id="p-ist" class="d-none">Lonmlorem ipsum dolor sit amet consectetur adipisicing elit. Quasi pariatur reprehenderit amet recusandae mollitia fugit! Perspiciatis earum ab officiis aliquid? Repellendus animi praesentium quasi a architecto fugit perspiciatis doloribus reiciendis?</p>
+      
+      <button onclick="gioca() " class="bottone">GIOCA</button>
+      </div>
+        <div id="box-gioco" class="d-none border w-75 mx-auto text-center bg-white text-center mt-5">
+        <form >
+            <input id="numero" type="number" placeholder="inserisci numero">
+        </form>
+        <button onclick="controlla()">CHECK</button>
+        <div class="row">
+            <div class="col-sm-4">
+                <p>Tentativi</p>
+                <p>7</p>
+                <p id="tent"></p>
+            </div>
+            <div class="col-sm-4">
+                <p>SUGGERIMENTI</p>
+                <p id="sugg"></p>
+            </div>
+            <div class="col-sm-4">
+                <p>NUMERO INSERITI</p>
+                <p id="num_inseriti"></p>
+            </div>
+        </div>
+      </div>
+    
+
+    <script src="./js/script.js"></script>
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script> 
+</body>
+</html>
